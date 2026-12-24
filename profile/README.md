@@ -11,25 +11,23 @@ Kale follows your child’s curiosity and turns it into real learning, built for
 
 **[kalecomputer.com](https://kalecomputer.com)** · [LinkedIn](https://www.linkedin.com/company/kalecomputer/) · [X](https://x.com/KaleComputer) · [Instagram](https://www.instagram.com/kalecomputer/)
 
-<img src="kale-explore.gif" alt="The Kale website scrolling from “A dedicated space for learning” to “It starts with a question”, with the Kale computer turning to show each screen" width="100%">
+<img src="kale-explore.gif" alt="The Kale computer turning around, from its Explore screen of question cards like “Why are leaves green?” to its back, and round again" width="520">
 
 </div>
 
 <br>
 
-**Writing that builds hand and mind.** Block letters, then cursive, practiced with Kale’s pen. The kind of patient, hands-on skill most screens skip.
+**It starts with a question.** Every day, Kale offers fresh questions chosen around what catches your child’s eye. Each one is the start of real learning, led by what they already love.
 
-<img src="kale-writing.gif" alt="Kale’s pen copying a sentence from a book in handwriting on the Kale computer, next to the words “Writing that builds hand and mind”" width="100%">
+**Math that teaches the why.** Kids work through math problems by hand, and Kale shows the reasoning behind each one, so it actually makes sense.
 
 **Made to wonder.** We built Kale to give kids a protected space to explore, learn, and create, away from endless feeds and doomscrolling, so screen time is intentional.
 
-<img src="kale-device.jpg" alt="The Kale computer with its pen, strap and a small white dog charm, next to the words “Made to wonder”" width="100%">
-
 **A window into their world.** The Grownup app brings you closer to what’s catching their imagination and how they’re growing, with a little less guesswork.
 
-<img src="kale-grownup-app.jpg" alt="The Kale Grownup app on a phone, showing how a sample child is growing in reading, science, writing and math" width="100%">
-
 <div align="center">
+
+<img src="kale-math.jpg" alt="The Kale computer showing 30 × 3 with a cheetah and a number line" width="32%"> <img src="kale-device.jpg" alt="The Kale computer with its pen, its strap and a small white dog on its side" width="32%"> <img src="kale-grownup-app.jpg" alt="A hand holding a phone with the Grownup app’s home screen for Robin, a sample child" width="32%">
 
 **[Join our founding families](https://kalecomputer.com/founding-family)** to be among the first to try Kale and help shape the product.
 
