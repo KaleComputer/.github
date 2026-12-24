@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="kale-wordmark-off-white.svg">
-  <img src="kale-wordmark-green.svg" alt="Kale" width="150">
-</picture>
+<img src="kale-wordmark-orange.svg" alt="Kale" width="150">
 
 # The computer for curious kids
 
