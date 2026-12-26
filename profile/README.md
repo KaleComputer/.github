@@ -1,29 +1,34 @@
 <div align="center">
 
-<img src="icon.svg" alt="Kale" width="140" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="kale-wordmark-white.svg">
+  <img src="kale-wordmark-orange.svg" alt="Kale" width="150">
+</picture>
 
-# A computer for curious kids.
+# The computer for curious kids
 
-A first computer for ages 6–12. Kids read, write, draw, code, and chase their own questions — with AI that helps them make things, not feeds that keep them scrolling.
+Kale follows your child’s curiosity and turns it into real learning, built for how capable kids actually are.
 
-**[kale.computer](https://kale.computer)** · [LinkedIn](https://www.linkedin.com/company/hellodaso/)
+**[kalecomputer.com](https://kalecomputer.com)** · [LinkedIn](https://www.linkedin.com/company/kalecomputer/) · [X](https://x.com/KaleComputer) · [Instagram](https://www.instagram.com/kalecomputer/)
+
+<img src="kale-explore.gif" alt="The Kale computer turning around, from its Explore screen of question cards like “Why are leaves green?” to its back, and round again" width="520">
 
 </div>
 
-<br />
+<br>
 
-**Made for making, not scrolling.** Writing, drawing, coding, reading, research. No feeds, no ads, no autoplay, no engagement tricks — a session on Kale ends with your kid going off to build something, not begging for five more minutes.
+**It starts with a question.** Every day, Kale offers fresh questions chosen around what catches your child’s eye. Each one is the start of real learning, led by what they already love.
 
-**Curiosity, kept.** When your kid asks "why are there so many birds outside?", Kale helps them turn it into a real project — researching, collecting, making. The AI is a tool they use to build things, never a pretend friend.
+**Math that teaches the why.** Kids work through math problems by hand, and Kale shows the reasoning behind each one, so it actually makes sense.
 
-**It grows with your child.** A six-year-old and a twelve-year-old need different computers. Kale adapts to your kid's reading level and hands them more depth exactly as they're ready for it.
+**Made to wonder.** We built Kale to give kids a protected space to explore, learn, and create, away from endless feeds and doomscrolling, so screen time is intentional.
 
-**You stay close.** A short note each week about what your kid explored and made, and real ways to jump in. Evidence of learning, not surveillance.
-
-<br />
+**A window into their world.** The Grownup app brings you closer to what’s catching their imagination and how they’re growing, with a little less guesswork.
 
 <div align="center">
 
-<sub>We're starting with a handful of curious families — [come build with us](https://kale.computer).</sub>
+<img src="kale-math.jpg" alt="The Kale computer showing 30 × 3 with a cheetah and a number line" width="32%"> <img src="kale-device.jpg" alt="The Kale computer with its pen, its strap and a small white dog on its side" width="32%"> <img src="kale-grownup-app.jpg" alt="A hand holding a phone with the Grownup app’s home screen for Robin, a sample child" width="32%">
+
+**[Join our founding families](https://kalecomputer.com/founding-family)** to be among the first to try Kale and help shape the product.
 
 </div>
